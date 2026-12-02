@@ -40,6 +40,7 @@ void test03() {
 	int expected[]{ 1, 1, 1 };
 	test(array, size, expected, "test03");
 }
+
 void test04() {
 	int size = 1;
 	int array[]{ 7 };
